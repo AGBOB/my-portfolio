@@ -1,0 +1,626 @@
+@import url('https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&family=Nata+Sans:wght@100..900&display=swap');
+
+
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+    --color-gray-white: rgb(239, 238, 234);
+    --color-dark-blue: rgb(9, 0, 64);
+    --color-light-green: rgb(141, 216, 255);
+    --color-black: rgb(0, 0, 0);
+    --color-blue: rgb(11, 29, 81);
+}
+
+body {
+    font-family: "Mozilla Headline, Nata Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+
+
+    background-color: rgba(206, 206, 206, 0.699);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Mozilla Headline", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+p {
+    font-family: "Nata Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+
+
+
+
+
+/* HEADER */
+
+.header {
+    height: 100px;
+    background-color: var(--color-gray-white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 50px;
+    position: sticky;
+    top: 0;
+}
+
+
+
+
+
+.logo {
+    height: auto;
+    width: 150px;
+}
+
+.logo img {
+    max-width: 100%;
+    max-height: auto;
+}
+
+
+
+
+.creat {
+    background: linear-gradient(70deg, blue, green);
+    padding: 10px;
+    border-radius: 30px;
+}
+
+.creat h2 {
+    color: var(--color-gray-white);
+    font-size: 20px;
+    padding: 5px;
+}
+
+
+.navigation-list {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+
+.nav_list a {
+    text-decoration: none;
+    color: var(--color-blue);
+    font-size: 12px
+}
+
+
+
+.head-line {
+    height: 60px;
+    background-color: var(--color-dark-blue);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.head-line h2 {
+    color: var(--color-gray-white);
+    font-size: 15px;
+}
+
+
+
+
+
+/* CONTAINER CONTENT */
+
+.container {
+    width: 100%;
+    height: auto;
+    background-color: purple;
+}
+
+
+
+
+
+
+
+
+
+.intro-content {
+    height: auto;
+    width: 100%;
+}
+
+.backimage {
+    height: 400px;
+    width: 100%;
+    background-image: url(/images/backimage.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.intro-info {
+    height: 200px;
+    width: 40%;
+    background-color: var(--color-gray-white);
+    margin-top: 90px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 3px 3px 10px rgb(97, 97, 97);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+
+    h3 {
+        color: var(--color-black);
+        font-size: 25px;
+        text-decoration: underline;
+    }
+
+    p {
+        color: var(--color-blue);
+    }
+
+    .goal {
+        font-size: 15px;
+        text-align: center;
+        color: var(--color-blue);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+.container2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 50px;
+    gap: 20px;
+}
+
+
+
+
+.info-content-images {
+    height: auto;
+    width: 60%;
+    background-color: var(--color-gray-white);
+    box-shadow: 3px 3px 10px rgb(158, 158, 158);
+    margin: 15px 0 60px 0;
+    padding: 20px;
+}
+
+.about-information {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    gap: 30px;
+}
+
+.about {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.about-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.about h2 {
+    text-align: center;
+    color: var(--color-black);
+    text-decoration: underline;
+}
+
+.about-list li {
+    color: var(--color-blue);
+    font-size: 16px;
+    line-height: 25px;
+}
+
+
+.learning {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.learning h2 {
+    color: var(--color-black);
+    text-align: center;
+    text-decoration: underline;
+}
+
+.learning-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.learning-list li {
+    color: var(--color-blue);
+    font-size: 16px;
+    line-height: 25p
+}
+
+
+.enjoy-about-web {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.enjoy-about-web h2 {
+    color: var(--color-black);
+    text-align: center;
+    text-decoration: underline;
+}
+
+.enjoy-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.enjoy-list li {
+    color: var(--color-blue);
+    font-size: 16px;
+    line-height: 25p
+}
+
+
+
+.myfirts-image {
+    height: 150px;
+    width: 150px;
+    background-color: aqua;
+    background-image: url(./images/blings1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 200px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.info-content-images2 {
+    height: auto;
+    width: 40%;
+    background-color: var(--color-gray-white);
+    box-shadow: 3px 3px 10px rgb(158, 158, 158);
+    margin: 15px 0 60px 0;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.about-information2 {
+    padding: 50px;
+}
+
+.mysecond-image {
+    height: 350px;
+    width: 350px;
+    background-color: aqua;
+    background-image: url(./images/blings2.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 200px;
+}
+
+
+.skills {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.skills h2 {
+    color: var(--color-black);
+    text-align: center;
+    text-decoration: underline;
+    margin-top: 20px;
+}
+
+.skill-list {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.skill-list li {
+    color: var(--color-blue);
+    font-size: 16px;
+    line-height: 25p
+}
+
+
+
+
+
+
+
+
+
+
+.footer {
+    height: 100px;
+    background-color: var(--color-dark-blue);
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer p {
+    color: var(--color-gray-white);
+    font-size: 12px
+}
+
+
+
+
+
+
+
+
+
+
+
+@media (width <= 1080px){
+    .intro-info{
+        width: 80%;
+    }
+
+    .info-content-images{
+        width: fit-content;
+    }
+    .info-content-images2{
+       width: 45%;
+    }
+    .skills{
+        padding: 20px;
+    }
+}
+
+
+@media (width <= 1000px){
+    .info-content-images{
+        width: 70%;
+    }
+    .info-content-images2{
+        width: 45%;
+       padding: 40px;
+    }
+    .skills{
+        padding: 20px;
+    }
+}
+
+
+@media (width <= 895px){
+    .info-content-images{
+        width: 80%;
+    }
+    .info-content-images2{
+        width: 50%;
+       padding: 40px;
+    }
+    .skills{
+        padding: 20px;
+    }
+}
+
+
+
+
+
+
+
+
+
+@media (width <= 800px) {
+
+    .header {
+        width: 100%;
+    }
+
+    .creat{
+        padding: 8px;
+
+        h2{
+            font-size: 17px;
+        }
+    }
+
+    .container {
+        width: 100%;
+    }
+
+
+
+
+
+
+    .intro-info {
+        width: 70%;
+    }
+
+    .container2 {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .info-content-images {
+        width: 100%;
+    }
+
+    .info-content-images2 {
+        width: fit-content;
+    }
+}
+
+
+@media (width <= 625px){
+    .intro-info{
+        width: 85%;
+    }
+}
+
+
+@media (width <=500px) {
+    .header{
+        padding: 5px 20px;
+        gap: 2px;
+    }
+
+
+    .creat{
+        padding: 5px;
+
+        h2{
+            font-size: 12px;
+        }
+    }
+    
+    
+    
+    .navigation-list{
+        gap: 20px;
+    }
+    
+    
+    
+    .intro-info {
+        width: 100%;
+
+        h3 {
+            font-size: 20px;
+        }
+
+        p {
+            font-size: 13px;
+        }
+
+        .goal {
+            font-size: 13px;
+        }
+    }
+
+
+    .info-content-images {
+        .about h2 {
+            font-size: 20px;
+        }
+    }
+
+    .about-list li {
+        font-size: 13px;
+    }
+
+
+
+
+
+    .learning {
+        .learning h2 {
+            font-size: 19px;
+        }
+
+        .learning-list li{
+            font-size: 13px;
+        }
+    }
+
+
+
+
+    .enjoy-about-web{
+        .enjoy-about-web h2{
+            font-size: 17px;
+        }
+
+        
+        .enjoy-list li{
+            font-size: 13px;
+        }
+    }
+
+
+
+
+
+
+
+
+    .info-content-images2 {
+        width: 100%;
+    }
+
+    .mysecond-image{
+        height: 300px;
+        width: 300px;
+    }
+
+    .skills {
+
+        h2 {
+            font-size: 20px;
+        }
+    }
+
+    .skill-list li {
+        font-size: 13px;
+    }
+}
